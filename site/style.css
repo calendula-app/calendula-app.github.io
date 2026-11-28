@@ -177,15 +177,15 @@ h1 {
 .block {
   position: relative;
   border-radius: 16px;
-  padding: var(--s-3) var(--s-4) var(--s-3) 34px;
+  padding: var(--s-3) var(--s-4) var(--s-3) 38px;
   background: linear-gradient(180deg, var(--wa), var(--wb));
 }
 .block::before {
   content: "";
   position: absolute;
   left: var(--s-4); top: var(--s-3); bottom: var(--s-3);
-  width: 4px;
-  border-radius: 2px;
+  width: 6px;
+  border-radius: 3px;
   background: linear-gradient(180deg, var(--sa), var(--sb));
 }
 
@@ -219,11 +219,11 @@ h1 {
 .c-rose   { --a: #F58CB9; --b: #D9488A; --dot: #F27BB0; }
 .c-amber  { --a: #FFE566; --b: #FF8403; --dot: #FFB547; }
 .block, .task {
-  --wa: color-mix(in srgb, var(--a) 26%, var(--glass));
-  --wb: color-mix(in srgb, var(--b) 26%, var(--glass));
+  --wa: color-mix(in srgb, var(--a) 34%, var(--glass));
+  --wb: color-mix(in srgb, var(--b) 34%, var(--glass));
   --sa: var(--a); --sb: var(--b);
-  --tw: color-mix(in srgb, var(--b) 8%, var(--glass));
-  --tr: color-mix(in srgb, var(--b) 40%, var(--surface));
+  --tw: color-mix(in srgb, var(--b) 13%, var(--glass));
+  --tr: color-mix(in srgb, var(--b) 50%, var(--surface));
 }
 
 /* ---------- Text pages ---------- */
