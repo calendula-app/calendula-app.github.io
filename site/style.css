@@ -130,15 +130,10 @@ h1 {
   letter-spacing: -0.01em;
 }
 
-/* Official Apple badge (site/badges, from developer.apple.com; never redraw) */
-.store-badge { display: inline-block; margin-top: var(--s-6); line-height: 0; border-radius: 8px; transition: transform 0.15s ease, opacity 0.15s ease; -webkit-tap-highlight-color: transparent; }
-.store-badge img { height: 44px; width: auto; }
-.store-badge:hover { opacity: 0.85; }
-.store-badge:active { transform: scale(0.97); }
-.platforms { margin: var(--s-2) 0 0; font-size: 13px; line-height: 1.4; color: var(--ink-3); text-wrap: balance; }
+.platforms { margin: var(--s-3) 0 0; font-size: 13px; line-height: 1.4; color: var(--ink-3); text-wrap: balance; }
 .platforms span { color: var(--ink-2); }
 
-/* Plain pill link (404 "Back to Calendula") */
+/* White pill: hero "Download" and the 404 "Back to Calendula" */
 .store-btn {
   display: inline-flex;
   align-items: center;
@@ -151,8 +146,12 @@ h1 {
   box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.5);
   font-size: 15px;
   line-height: 1.2;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
 }
 .store-btn:hover { text-decoration: none; background: #f2eef6; }
+.store-btn:active { transform: scale(0.97); }
+.store-btn svg { width: 16px; height: 16px; margin: -2px 7px 0 -2px; fill: currentColor; flex: none; }
 
 /* ---------- Agenda: features drawn as day blocks ---------- */
 .agenda { list-style: none; margin: var(--s-7) 0 0; padding: 0; display: grid; gap: var(--s-2); }
