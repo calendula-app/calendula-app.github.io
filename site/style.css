@@ -130,21 +130,33 @@ h1 {
   letter-spacing: -0.01em;
 }
 
+/* App Store badge: the familiar Apple layout (logo + two lines),
+   white on the night page so it reads at a glance. */
 .store-btn {
   display: inline-flex;
   align-items: center;
+  gap: 10px;
   margin-top: var(--s-6);
-  padding: var(--s-3) var(--s-5);
-  border-radius: 999px;
+  padding: 9px 22px 9px 18px;
+  border-radius: 14px;
   background: #ffffff;
-  color: #17141c;
-  font-weight: 650;
-  box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.5);
-  font-size: 15px;
-  line-height: 1.2;
+  color: #000000;
+  box-shadow: 0 8px 22px -10px rgba(0, 0, 0, 0.6);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
 }
+.store-btn svg { width: 26px; height: 26px; fill: currentColor; flex: none; margin-top: -3px; }
+.store-btn span {
+  display: flex; flex-direction: column; align-items: flex-start;
+  font-size: 22px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05;
+  white-space: nowrap;
+}
+.store-btn small { font-size: 11.5px; font-weight: 500; letter-spacing: 0; line-height: 1.2; }
 .store-btn:hover { text-decoration: none; background: #f2eef6; }
-.store-btn.soon { cursor: default; }
+.store-btn:active { transform: scale(0.97); }
+.store-note { margin: var(--s-3) 0 0; font-size: 13px; color: var(--ink-3); }
+/* 404 "Back" link keeps the simple one-line pill */
+.store-btn.plain { border-radius: 999px; padding: var(--s-3) var(--s-5); font-size: 15px; font-weight: 650; color: #17141c; }
 
 /* ---------- Agenda: features drawn as day blocks ---------- */
 .agenda { list-style: none; margin: var(--s-7) 0 0; padding: 0; display: grid; gap: var(--s-2); }
@@ -266,6 +278,18 @@ footer {
   font-size: 13px;
   color: var(--ink-3);
 }
+/* Social: quiet translucent glyphs in one row */
+.social { display: flex; justify-content: center; gap: var(--s-2); margin-bottom: var(--s-5); }
+.social a {
+  display: grid; place-items: center;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  color: var(--ink);
+  opacity: 0.45;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+.social a:hover, .social a:focus-visible { opacity: 0.95; background: rgba(255, 255, 255, 0.06); text-decoration: none; }
+.social svg { width: 20px; height: 20px; fill: currentColor; }
 footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-2) var(--s-5); }
 footer nav a { color: var(--ink-2); font-weight: 500; }
 footer p { color: var(--ink-3); margin: var(--s-3) 0 0; }
