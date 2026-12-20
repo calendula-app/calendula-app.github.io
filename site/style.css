@@ -137,21 +137,22 @@ h1 {
 .store-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 140px;
   margin-top: var(--s-6);
-  padding: var(--s-3) var(--s-5);
+  padding: 12px 26px;
   border-radius: 999px;
   background: #ffffff;
   color: #17141c;
-  font-weight: 650;
+  font-weight: 600;
   box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.5);
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.2;
   transition: transform 0.15s ease, background-color 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 .store-btn:hover { text-decoration: none; background: #f2eef6; }
 .store-btn:active { transform: scale(0.97); }
-.store-btn svg { width: 16px; height: 16px; margin: -2px 7px 0 -2px; fill: currentColor; flex: none; }
 
 /* ---------- Agenda: features drawn as day blocks ---------- */
 .agenda { list-style: none; margin: var(--s-7) 0 0; padding: 0; display: grid; gap: var(--s-2); }
